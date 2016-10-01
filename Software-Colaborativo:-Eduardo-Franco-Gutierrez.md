@@ -34,7 +34,7 @@ public class DecimalCollection {
 
 ````
 # Mejoras de Fraction
-Como podemos comprobar en el proyecto se encuentra la clase **Fraction**, donde maneja fracciones matemáticas. En dicha clase se pretende realizar varias mejoras descritas mas adelante,la clase es la siguiente::
+Como podemos comprobar en el proyecto se encuentra la clase **Fraction**, donde maneja fracciones matemáticas. En dicha clase se pretende realizar varias mejoras descritas mas adelante,la clase es la siguiente:
 
 ````java
 public class Fraction {
@@ -44,9 +44,10 @@ public class Fraction {
 }
 ````
 ### Mejora suma - Feature#04
-Se pretende realizar la mejora donde incluya el metodo de suma de dos fraciones dadas, donde devuelva la suma de las dos
+Se pretende realizar la mejora donde incluya el metodo de suma de dos fraciones dadas, donde devuelva la suma de las dos. Cuidado con los merge de las ramas a develop, hay mas programadores que estan tocando la misma clase puede producir conflicto, acuerdate de primero bajarte (fetch y mergear) los cambios de develop antes de subir a remoto.
 ### Mejora resta  - Feature#05
-Se pretende realizar la mejora donde incluya el metodo de resta de dos fraciones dadas, donde devuelva la resta de las dos
+Se pretende realizar la mejora donde incluya el metodo de resta de dos fraciones dadas, donde devuelva la resta de las dos.
+Cuidado con los merge de las ramas a develop, hay mas programadores que estan tocando la misma clase puede producir conflicto, acuerdate de primero bajarte (fetch y mergear) los cambios de develop antes de subir a remoto.
 ### Mejora mayor  - Feature#06
-Se pretende realizar la mejora donde incluya el metodo de mayot de dos fraciones dadas, donde devuelva la fraccion mayo de las dos
+Se pretende realizar la mejora donde incluya el metodo de mayot de dos fraciones dadas, donde devuelva la fraccion mayo de las dos.Cuidado con los merge de las ramas a develop, hay mas programadores que estan tocando la misma clase puede producir conflicto, acuerdate de primero bajarte (fetch y mergear) los cambios de develop antes de subir a remoto.
 
